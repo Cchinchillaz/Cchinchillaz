@@ -1,85 +1,52 @@
-<h1 align="center"> Hey there! I'm Chinchin 👋 </h1>
-<h3 align="center">I'm a computer engineering student who loves philosophy and math. 📚 I used to focus on development. 💻 Lately, exploring some new things 🔐.</h3>
-<br>
+<h1 align="center">Hi, I'm Chinchin 👋</h1>
 
-<h2>🛠️ My Tech Stacks</h2>
-<p>I've worked with:</p>
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <p><b>Programming Languages</b></p>
-      <p align="left">
-          <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><b>Frontend Development</b></p>
-      <p align="left">
-          <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://svelte.dev" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" alt="svelte" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://nextjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/> </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><b>Backend & APIs</b></p>
-      <p align="left">
-          <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.rabbitmq.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitmq" width="40" height="40"/> </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><b>Databases</b></p>
-      <p align="left">
-          <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original-wordmark.svg" alt="mariadb" width="40" height="40"/> </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><b>Tools & Platforms</b></p>
-      <p align="left">
-          <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><b>Testing & Automation</b></p>
-      <p align="left">
-          <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> &nbsp;&nbsp;
-          <a href="https://docs.pytest.org/en/stable/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytest/pytest-icon.svg" alt="pytest" width="40" height="40"/> </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br> <h2>📊 My Language Breakdown</h2>
 <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=cchinchillaz&layout=compact&hide_title=true&theme=radical" alt="cchinchillaz Top Languages" />
-</p>
-<br>
-
-<h2>🌐 Connect with Me</h2>
-<p>
-    <a href="https://www.linkedin.com/in/nattarin-chetpattananondh-8656a5312/" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Nattarin Chetpattananondh LinkedIn" height="30" width="40" />
-</a> &nbsp;&nbsp;
-    <a href="mailto:nattarinchet@gmail.com" target="_blank" rel="noreferrer">
-    <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Email me" height="40" width="40" />
-    </a>
+  <b>Computer Engineering @ Chulalongkorn University</b><br/>
+  Software engineer who loves trying new things. I started out building apps,<br/>
+  and I keep picking up new areas, from platforms to machine learning.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/nattarin-chetpattananondh-8656a5312/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:nattarinchet@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.credly.com/badges/5ab17c3a-c51a-462d-9986-d64038e77bac/public_url"><img src="https://img.shields.io/badge/ISC2-Certified_in_Cybersecurity-2E7D32?style=flat" alt="ISC2 CC"/></a>
+</p>
+
+---
+
+### About me
+
+- 🎓 Final-year Computer Engineering student at Chulalongkorn University
+- 🌱 Always up for learning something new and building things I haven't tried before
+- 🧠 Interested in system design, platform engineering and ML engineering
+
+### Tech stack
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,go,py,ts,js,cpp,cs" alt="Languages"/>
+
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi" alt="Backend"/>
+
+**Frontend & mobile**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,svelte,tailwind" alt="Frontend and mobile"/>
+
+**Data & messaging**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,rabbitmq,firebase" alt="Data and messaging"/>
+
+**DevOps & tools**<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,git,figma,unity,matlab" alt="DevOps and tools"/>
+
+**Testing:** JUnit · Pytest · Selenium · Cucumber · Jest
+
+### Achievements
+
+- 🥇 Gold medal, TESA Top Gun Rally 2024 (built the machine learning part)
+- 🥈 Silver medal, 19th Thailand Mathematical Olympiad (TMO19)
+- 🛡️ [ISC2 Certified in Cybersecurity (CC)](https://www.credly.com/badges/5ab17c3a-c51a-462d-9986-d64038e77bac/public_url)
+
+### GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=cchinchillaz&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E" alt="Top languages"/>
+</p>
